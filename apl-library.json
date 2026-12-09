@@ -1,20 +1,20 @@
 {
-  "name": "anticaptchaofficial",
-  "package": "anticaptchaofficial",
-  "version": "1.0.0",
-  "title": "مكتبة anticaptchaofficial — مكتبة anticaptchaofficial للغة APL للغة APL",
-  "description": "مكتبة anticaptchaofficial للغة APL. كلمات عربية للغة APL تلف حزمة anticaptchaofficial.",
-  "entry": "anticaptchaofficial_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "anticaptchaofficial"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "anticaptchaofficial"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-anticaptchaofficial"
+ "name": "anticaptchaofficial",
+ "package": "anticaptchaofficial",
+ "version": "1.0.0",
+ "title": "مكتبة anticaptchaofficial للغة APL",
+ "description": "مكتبة anticaptchaofficial للغة APL. كلمات عربية للغة APL تلف حزمة anticaptchaofficial.",
+ "entry": "anticaptchaofficial_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "anticaptchaofficial"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "anticaptchaofficial"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-anticaptchaofficial"
 }

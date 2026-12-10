@@ -3,7 +3,7 @@
  "package": "anticaptchaofficial",
  "version": "1.0.0",
  "title": "مكتبة anticaptchaofficial للغة APL",
- "description": "مكتبة anticaptchaofficial للغة APL. كلمات عربية للغة APL تلف حزمة anticaptchaofficial.",
+ "description": "حل تحدي ALTCHA عبر anti-captcha بأسماء عربية: إرسال التحدي واستلام الحل.",
  "entry": "anticaptchaofficial_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
